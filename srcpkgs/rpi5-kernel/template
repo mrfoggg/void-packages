@@ -14,9 +14,9 @@
 #
 # XXX: KEEP IN SYNC WITH rpi-kernel
 pkgname=rpi5-kernel
-version=7.4.0rc2
+version=7.4.0
 revision=1
-_githash=2ccbd6be7ba941ee1de89a03de428f19f375ecf1
+_githash=5bb9920988815b5d166d833422b944e94a57ffe0
 archs="aarch64*"
 hostmakedepends="perl kmod uboot-mkimage openssl-devel bc bison flex xz pahole
  python3 elfutils-devel cpio tar zstd"
@@ -26,7 +26,7 @@ maintainer="classabbyamp <void@placeviolette.net>"
 license="GPL-2.0-only"
 homepage="http://www.kernel.org"
 distfiles="https://github.com/raspberrypi/linux/archive/${_githash}.tar.gz"
-checksum=757ce616b95d6b254714801e09fc7b0928fc242ac54a7258e63c723aadc99642
+checksum=143b90666e40bc7444ce58c77351cc42e68b0fbae3736b28159dfcde2c250248
 python_version=3
 
 _kernver="${version/rc/-rc}_${revision}"
